@@ -53,3 +53,7 @@ No additional dependencies or installations are required.
 ---
 
 Built with ❤️ as part of the AveFold Software Engineer Assignment.
+Project Preview:
+<img width="1916" height="906" alt="image" src="https://github.com/user-attachments/assets/09ebdf60-c9ab-4981-8886-1d700ef2b3ef" />
+A preview of the responsive developer profile card built for the AveFold assignment.
+
